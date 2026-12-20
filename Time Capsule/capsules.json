@@ -1,0 +1,17 @@
+[
+    {
+        "title": "My 4th Semester Goal",
+        "message": "Build one project on my own.",
+        "unlock_date": "15-01-2027"
+    },
+    {
+        "title": "Another",
+        "message": "Msg",
+        "unlock_date": "01-03-2027"
+    },
+    {
+        "title": "Today Test",
+        "message": "Hello from the past!",
+        "unlock_date": "01-12-2026"
+    }
+]
